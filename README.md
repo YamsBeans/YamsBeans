@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Omor @YamsBeans
-- 👀 I’m interested in Computers, AI, Photography, Games
+- 👀 I’m interested in Computer Hardware, Web Development, Photography, Games, and AI
 - 💞️ I’m looking to collaborate on Software Development 
 - 📫 How to reach me: My email is yamsbeans@gmail.com
 - 😄 Pronouns: He/Him

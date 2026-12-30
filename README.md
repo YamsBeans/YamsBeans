@@ -1,8 +1,7 @@
-- 👋 Hi, I’m Omor @YamsBeans
+- 👋 Yo, I’m Yams
 - 👀 I’m interested in Computer Hardware, Web Development, Photography, Games, and AI
 - 💞️ I’m looking to collaborate on Software Development 
 - 📫 How to reach me: My email is yamsbeans@gmail.com
-- 😄 Pronouns: He/Him
 - ⚡ Fun fact: I have no enemies
 
 <!---

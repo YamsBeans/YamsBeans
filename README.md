@@ -1,5 +1,5 @@
 - 👋 Yo, I’m Yams
-- 👀 I’m interested in Computer Hardware, Web Development, Photography, Games, and AI
+- 👀 I’m interested in Tech, Photography, Games, and Stuff
 - 💞️ I’m looking to collaborate on Software Development 
 - 📫 How to reach me: My email is yamsbeans@gmail.com
 - ⚡ Fun fact: I have no enemies
